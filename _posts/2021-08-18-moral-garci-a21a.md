@@ -34,13 +34,13 @@ cycles: false
 bibtex_author: Moral Garc\'{\i}a, Seraf\'{\i}n and Castellano, Javier Garc\'{\i}a
   and Ruiz, Carlos J. Mantas and Abell\'an, Joaqu\'{\i}n
 author:
-- given: Serafı́n
-  family: Moral Garcı́a
-- given: Javier Garcı́a
+- given: Serafín
+  family: Moral García
+- given: Javier García
   family: Castellano
 - given: Carlos J. Mantas
   family: Ruiz
-- given: Joaquı́n
+- given: Joaquín
   family: Abellán
 date: 2021-08-18
 address:

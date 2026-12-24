@@ -31,9 +31,9 @@ order: 229
 cycles: false
 bibtex_author: Moral Garc\'{\i}a, Seraf\'{\i}n and Abell\'an, Joaqu\'{\i}n
 author:
-- given: Serafı́n
-  family: Moral Garcı́a
-- given: Joaquı́n
+- given: Serafín
+  family: Moral García
+- given: Joaquín
   family: Abellán
 date: 2021-08-18
 address:
